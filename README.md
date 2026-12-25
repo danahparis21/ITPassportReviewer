@@ -128,7 +128,7 @@ All exams are sourced from official **ITPEC exam form PDFs** and answer keys, th
 | Frontend | Vanilla HTML + CSS + JavaScript (zero frameworks) |
 | Styling | Custom CSS design system — rose/blush palette, glassmorphism, dark mode tokens |
 | Typography | Google Fonts — Outfit, Plus Jakarta Sans, Cormorant Garamond |
-| AI Explanations | Google Gemini API (`gemini-2.5-flash`) via Vercel Serverless Functions |
+| AI Explanations | OpenAI API |
 | Deployment | Vercel (auto-deploy on push to `main`) |
 | Data | Static `questions.json` — flat file, no database needed |
 | Session Storage | Browser `localStorage` + JSON export/import |
