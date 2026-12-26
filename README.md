@@ -128,7 +128,7 @@ All exams are sourced from official **ITPEC exam form PDFs** and answer keys, th
 | Frontend | Vanilla HTML + CSS + JavaScript (zero frameworks) |
 | Styling | Custom CSS design system — rose/blush palette, glassmorphism, dark mode tokens |
 | Typography | Google Fonts — Outfit, Plus Jakarta Sans, Cormorant Garamond |
-| AI Explanations | OpenAI API |
+| AI Explanations | Groq API (`openai/gpt-oss-120b`) via Vercel Serverless Functions (with Gemini & DeepSeek fallback) |
 | Deployment | Vercel (auto-deploy on push to `main`) |
 | Data | Static `questions.json` — flat file, no database needed |
 | Session Storage | Browser `localStorage` + JSON export/import |
@@ -148,7 +148,7 @@ itpassport/
 │   │   └── 2026-apr/       # p-03.jpg … p-37.jpg
 │   └── images/             # README & UI screenshots
 ├── api/
-│   ├── explain.js          # Serverless function → Gemini AI
+│   ├── explain.js          # Serverless function → Groq / Gemini / DeepSeek AI
 │   └── session.js          # Serverless function → session helpers
 ├── exam_reviewers/         # Source exam JSONs + page images (per exam)
 │   ├── april2025S/
